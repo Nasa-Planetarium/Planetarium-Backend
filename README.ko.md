@@ -19,6 +19,8 @@
 
 **[🌐 라이브 데모](https://emberline-9sd.pages.dev)** · **[🖥️ 프런트 레포](https://github.com/Nasa-Planetarium/Planetarium-Frontend)** · **[🛰️ 모델 레포](https://github.com/Nasa-Planetarium/Planetarium-AI)** · **[📜 API 계약](contract/openapi.yaml)**
 
+🏆 NASA Space Apps Challenge Seoul 2026 **Data Excellence Recognition** 수상
+
 </div>
 
 ---
