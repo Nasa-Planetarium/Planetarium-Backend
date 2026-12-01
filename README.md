@@ -19,6 +19,8 @@
 
 **[🌐 Live demo](https://emberline-9sd.pages.dev)** · **[🖥️ Frontend repo](https://github.com/Nasa-Planetarium/Planetarium-Frontend)** · **[🛰️ Model repo](https://github.com/Nasa-Planetarium/Planetarium-AI)** · **[📜 API contract](contract/openapi.yaml)**
 
+🏆 **Data Excellence Recognition** · NASA Space Apps Challenge Seoul 2026
+
 </div>
 
 ---
